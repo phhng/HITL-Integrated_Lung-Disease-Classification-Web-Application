@@ -6,11 +6,13 @@ from .utils.api import (
 )
 
 with gr.Blocks(
-    title="Hệ thống chẩn đoán bệnh phổi",
+    # title="Hệ thống chẩn đoán bệnh phổi",
+    title="Lung Disease Classification System",
     theme=gr.themes.Ocean()
 ) as demo:
 
-    gr.Markdown("# Hệ thống chẩn đoán bệnh phổi")
+    # gr.Markdown("# Hệ thống chẩn đoán bệnh phổi")
+    gr.Markdown("# Lung Disease Classification System")
 
     with gr.Row():
 
@@ -23,12 +25,14 @@ with gr.Blocks(
             model_selector = gr.Dropdown(
                 choices=list(AVAILABLE_MODELS.keys()),
                 value="Kermany",
-                label="Chọn mô hình"
+                # label="Chọn mô hình"
+                label="Choose the model"
             )
 
             image_input = gr.Image(
                 type="pil",
-                label="Tải hình ảnh"
+                # label="Tải hình ảnh"
+                label="Upload image"
             )
 
             visualize_method = gr.Dropdown(
@@ -39,11 +43,13 @@ with gr.Blocks(
                     ("Occlusion Map", "occlusion"),
                 ],
                 value="gradcam",
-                label="Phương pháp giải thích"
+                # label="Phương pháp giải thích"
+                label="Explainable method"
             )
 
             predict_btn = gr.Button(
-                "Chẩn đoán",
+                # "Chẩn đoán",
+                "Prediction",
                 variant="primary"
             )
 
@@ -55,14 +61,17 @@ with gr.Blocks(
 
             with gr.Tabs():
 
-                with gr.Tab("Kết quả"):
+                # with gr.Tab("Kết quả"):
+                with gr.Tab("Results"):
 
                     prediction_output = gr.Textbox(
-                        label="Chẩn đoán"
+                        # label="Chẩn đoán"
+                        label="Prediction"
                     )
 
                     confidence_bar = gr.HTML(
-                        label="Độ tin cậy"
+                        # label="Độ tin cậy"
+                        label="Confidence"
                     )
 
                     # confidence_output = gr.Textbox(
@@ -72,18 +81,23 @@ with gr.Blocks(
                 # with gr.Tab("Giải thích"):
 
                     heatmap_output = gr.Image(
-                        label="Giải thích bằng hình ảnh"
+                        # label="Giải thích bằng hình ảnh"
+                        label="Visual explaination"
                     )
 
-                with gr.Tab("Phân tích"):
+                # with gr.Tab("Phân tích"):
+                with gr.Tab("Analysis"):
 
                     topk_output = gr.Dataframe(
-                        headers=["Lớp", "Tỷ lệ (%)"],
-                        label="Các chẩn đoán khác"
+                        # headers=["Lớp", "Tỷ lệ (%)"],
+                        # label="Các chẩn đoán khác"
+                        headers=["Class", "Percentage (%)"],
+                        label="Other predictions"
                     )
 
                     plot_output = gr.Plot(
-                        label="Biểu đồ tỷ lệ"
+                        # label="Biểu đồ tỷ lệ"
+                        label="Bar chart"
                     )
 
             # -------------------------
@@ -91,7 +105,8 @@ with gr.Blocks(
             # -------------------------
 
             with gr.Accordion(
-                "Phản hồi",
+                # "Phản hồi",
+                "Feedback",
                 open=False
             ):
 
@@ -109,15 +124,18 @@ with gr.Blocks(
                     choices=default_choices,
                     value=default_choices[0][1],
                     allow_custom_value=True,
-                    label="Chẩn đoán đúng"
+                    # label="Chẩn đoán đúng"
+                    label="Correct prediction"
                 )
 
                 feedback_btn = gr.Button(
-                    "Gửi phản hồi"
+                    # "Gửi phản hồi"
+                    "Send feedback"
                 )
 
                 feedback_status = gr.Textbox(
-                    label="Trạng thái phản hồi"
+                    # label="Trạng thái phản hồi"
+                    label="Feedback status"
                 )
 
             def update_feedback_choices(model_key):

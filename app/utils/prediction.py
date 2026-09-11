@@ -188,8 +188,8 @@ def predict_and_visualize(
             )
 
         ax.set_title(
-            # "Class Probabilities"
-            "Tỷ lệ theo lớp"
+            "Class Probabilities"
+            # "Tỷ lệ theo lớp"
         )
 
         plt.tight_layout()

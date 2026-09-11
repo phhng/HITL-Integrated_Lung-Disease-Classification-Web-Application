@@ -35,8 +35,10 @@ MODEL_CONFIGS = {
         "filename": "kermanymodel_42.keras",
         "num_classes": 2,
         "classes": {
-            "normal": "Bình thường",
-            "pneumonia": "Viêm phổi"
+            # "normal": "Bình thường",
+            # "pneumonia": "Viêm phổi"
+            "normal": "Normal",
+            "pneumonia": "Pneumonia"
         }
     },
 
@@ -45,19 +47,26 @@ MODEL_CONFIGS = {
         "num_classes": 4,
         "classes": {
             "covid-19": "COVID-19",
-            "lung_opacity": "Mờ phổi",
-            "normal": "Bình thường",
-            "pneumonia": "Viêm phổi"
+            # "lung_opacity": "Mờ phổi",
+            # "normal": "Bình thường",
+            # "pneumonia": "Viêm phổi"
+            "lung_opacity": "Lung Opacity",
+            "normal": "Normal",
+            "pneumonia": "Pneumonia"
         }
     },
-    "Rahman với lớp cắt": {
+    # "Rahman với lớp cắt": {
+    "Rahman with segmentation masks": {
         "filename": "cov_masked_42.keras",
         "num_classes": 4,
         "classes": {
             "covid-19": "COVID-19",
-            "lung_opacity": "Mờ phổi",
-            "normal": "Bình thường",
-            "pneumonia": "Viêm phổi"
+            # "lung_opacity": "Mờ phổi",
+            # "normal": "Bình thường",
+            # "pneumonia": "Viêm phổi"
+            "lung_opacity": "Lung Opacity",
+            "normal": "Normal",
+            "pneumonia": "Pneumonia"
         }
     },
 }
@@ -171,8 +180,8 @@ def submit_feedback(image,correct_class):
         FEEDBACK_DIR
     )
     PENDING_FEEDBACK = None
-    # return f"Saved to {path}"
-    return f"Lưu về {path}"
+    return f"Saved to {path}"
+    # return f"Lưu về {path}"
 
 def save_prediction(image,pred_class,root_dir,confidence=None):
     class_dir = os.path.join(root_dir, pred_class)
