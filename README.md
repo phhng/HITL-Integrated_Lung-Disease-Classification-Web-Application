@@ -2,7 +2,9 @@
 
 This repository contains the source code, experimental implementation, and web application for a lightweight multi-scale CNN framework for lung disease classification with a simulated Human-in-the-Loop (HITL) refinement process.
 
-The project supports both **binary pneumonia classification** and **multi-class lung disease classification**. It also includes an experimental simulation of iterative feedback-based model refinement and explainable AI (XAI) methods.
+The application supports both **binary pneumonia classification** and **multi-class lung disease classification**. 
+
+It also includes the notebook with experimental simulation of iterative feedback-based model refinement and explainable AI (XAI) methods.
 
 > **Note:** The HITL component in this study is a controlled simulation. No clinical professionals participated in the experiments. Validation ground-truth labels were used as surrogate expert annotations.
 
@@ -12,10 +14,10 @@ The framework consists of:
 
 * Lightweight multi-scale CNN architecture
 * Binary and multi-class lung disease classification
-* Iterative hard-sample refinement
 * Simulated Human-in-the-Loop feedback
 * Explainable AI (XAI) analysis
 * Web-based application for model inference
+* Notebook containing the model set up, training configurations, data split and preprocessing along with evaluation methods
 
 ## Dataset
 The datasets used in this study are available in the Kaggle repository 
@@ -24,7 +26,7 @@ Kermany: https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia.
 
 ## Reproducibility
 
-The complete source code, experimental configurations, and application are publicly available in this repository.
+The complete source code for the application and notebook are publicly available in this repository.
 
 The experiments can be reproduced in a GPU-enabled **Kaggle** environment using **TensorFlow** and **Keras**.
 
@@ -34,7 +36,7 @@ The repository contains the implementation required to reproduce the reported ex
 
 The project includes a web application for lung disease prediction.
 
-The application supports model inference and provides prediction results with confidence information. The project also includes functionality related to the simulated feedback workflow.
+The application supports model inference and provides prediction results, along with the function to save users (clinical experts) feedback.
 
 ## Requirements
 
