@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+*keras
+
 # Virtual environments
 venv/
 env/
@@ -28,3 +30,5 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+app/output/*.log
