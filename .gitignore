@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+*keras
+
 # Virtual environments
 venv/
 env/
