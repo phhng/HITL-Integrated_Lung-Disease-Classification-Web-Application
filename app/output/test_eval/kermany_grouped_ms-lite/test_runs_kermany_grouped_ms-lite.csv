@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,auc
+kermany_grouped,ms-lite,42,0.9610,0.9440,0.9550,0.9493,0.9912
+kermany_grouped,ms-lite,52,0.9724,0.9646,0.9626,0.9636,0.9938
+kermany_grouped,ms-lite,62,0.9691,0.9681,0.9500,0.9586,0.9935
+kermany_grouped,ms-lite,72,0.9691,0.9660,0.9520,0.9588,0.9921
+kermany_grouped,ms-lite,82,0.9740,0.9737,0.9574,0.9652,0.9918

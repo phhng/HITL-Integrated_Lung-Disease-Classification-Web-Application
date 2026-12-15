@@ -1,0 +1,90 @@
+2026-12-05 23:41:08,425 | INFO | Seed 42: loaded models\img_split\mscat_lite\model_42.keras
+2026-12-05 23:41:13,771 | INFO | Seed 42 test metrics: {'accuracy': '0.9778', 'precision': '0.9765', 'recall': '0.9668', 'f1': '0.9716', 'auc': '0.9928'}
+2026-12-05 23:41:14,222 | INFO | Seed 52: loaded models\img_split\mscat_lite\model_52.keras
+2026-12-05 23:41:19,677 | INFO | Seed 52 test metrics: {'accuracy': '0.9693', 'precision': '0.9727', 'recall': '0.9490', 'f1': '0.9600', 'auc': '0.9945'}
+2026-12-05 23:41:20,151 | INFO | Seed 62: loaded models\img_split\mscat_lite\model_62.keras
+2026-12-05 23:41:25,279 | INFO | Seed 62 test metrics: {'accuracy': '0.9795', 'precision': '0.9841', 'recall': '0.9640', 'f1': '0.9735', 'auc': '0.9943'}
+2026-12-05 23:41:25,683 | INFO | Seed 72: loaded models\img_split\mscat_lite\model_72.keras
+2026-12-05 23:41:30,683 | INFO | Seed 72 test metrics: {'accuracy': '0.9795', 'precision': '0.9798', 'recall': '0.9680', 'f1': '0.9737', 'auc': '0.9941'}
+2026-12-05 23:41:31,086 | INFO | Seed 82: loaded models\img_split\mscat_lite\model_82.keras
+2026-12-05 23:41:36,047 | INFO | Seed 82 test metrics: {'accuracy': '0.9710', 'precision': '0.9658', 'recall': '0.9602', 'f1': '0.9629', 'auc': '0.9934'}
+2026-12-05 23:41:36,055 | INFO | Saved output\test_eval\kermany_mscat_lite\test_runs_kermany_mscat_lite.csv
+2026-12-05 23:41:36,057 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_by_seed_kermany_mscat_lite.csv
+2026-12-05 23:41:36,101 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_by_seed_kermany_mscat_lite.csv
+2026-12-05 23:41:36,103 | INFO | overall_test | accuracy across 5 runs: 0.9754 +/- 0.0044
+2026-12-05 23:41:36,104 | INFO | overall_test | precision across 5 runs: 0.9758 +/- 0.0062
+2026-12-05 23:41:36,104 | INFO | overall_test | recall across 5 runs: 0.9616 +/- 0.0069
+2026-12-05 23:41:36,105 | INFO | overall_test | f1 across 5 runs: 0.9683 +/- 0.0057
+2026-12-05 23:41:36,105 | INFO | overall_test | auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-05 23:41:36,106 | INFO | class_test | NORMAL precision across 5 runs: 0.9763 +/- 0.0125
+2026-12-05 23:41:36,106 | INFO | class_test | NORMAL recall across 5 runs: 0.9316 +/- 0.0141
+2026-12-05 23:41:36,107 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9534 +/- 0.0085
+2026-12-05 23:41:36,107 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-05 23:41:36,108 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9752 +/- 0.0049
+2026-12-05 23:41:36,108 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9916 +/- 0.0046
+2026-12-05 23:41:36,108 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9833 +/- 0.0030
+2026-12-05 23:41:36,109 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-05 23:41:36,112 | INFO | Saved output\test_eval\kermany_mscat_lite\metrics_summary_kermany_mscat_lite.csv
+2026-12-05 23:41:36,124 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_pooled_kermany_mscat_lite.csv
+2026-12-05 23:41:36,135 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_kermany_mscat_lite.csv
+2026-12-05 23:41:36,254 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_normalized_kermany_mscat_lite.csv
+2026-12-06 00:01:49,127 | INFO | Seed 42: loaded models\img_split\mscat_lite\model_42.keras
+2026-12-06 00:01:54,435 | INFO | Seed 42 test metrics: {'accuracy': '0.9778', 'precision': '0.9765', 'recall': '0.9668', 'f1': '0.9716', 'auc': '0.9928'}
+2026-12-06 00:01:54,781 | INFO | Seed 52: loaded models\img_split\mscat_lite\model_52.keras
+2026-12-06 00:02:00,060 | INFO | Seed 52 test metrics: {'accuracy': '0.9693', 'precision': '0.9727', 'recall': '0.9490', 'f1': '0.9600', 'auc': '0.9945'}
+2026-12-06 00:02:00,461 | INFO | Seed 62: loaded models\img_split\mscat_lite\model_62.keras
+2026-12-06 00:02:05,828 | INFO | Seed 62 test metrics: {'accuracy': '0.9795', 'precision': '0.9841', 'recall': '0.9640', 'f1': '0.9735', 'auc': '0.9943'}
+2026-12-06 00:02:06,184 | INFO | Seed 72: loaded models\img_split\mscat_lite\model_72.keras
+2026-12-06 00:02:11,504 | INFO | Seed 72 test metrics: {'accuracy': '0.9795', 'precision': '0.9798', 'recall': '0.9680', 'f1': '0.9737', 'auc': '0.9941'}
+2026-12-06 00:02:11,852 | INFO | Seed 82: loaded models\img_split\mscat_lite\model_82.keras
+2026-12-06 00:02:17,088 | INFO | Seed 82 test metrics: {'accuracy': '0.9710', 'precision': '0.9658', 'recall': '0.9602', 'f1': '0.9629', 'auc': '0.9934'}
+2026-12-06 00:02:17,098 | INFO | Saved output\test_eval\kermany_mscat_lite\test_runs_kermany_mscat_lite.csv
+2026-12-06 00:02:17,100 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_by_seed_kermany_mscat_lite.csv
+2026-12-06 00:02:17,102 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_by_seed_kermany_mscat_lite.csv
+2026-12-06 00:02:17,103 | INFO | overall_test | accuracy across 5 runs: 0.9754 +/- 0.0044
+2026-12-06 00:02:17,104 | INFO | overall_test | precision across 5 runs: 0.9758 +/- 0.0062
+2026-12-06 00:02:17,105 | INFO | overall_test | recall across 5 runs: 0.9616 +/- 0.0069
+2026-12-06 00:02:17,105 | INFO | overall_test | f1 across 5 runs: 0.9683 +/- 0.0057
+2026-12-06 00:02:17,106 | INFO | overall_test | auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:02:17,106 | INFO | class_test | NORMAL precision across 5 runs: 0.9763 +/- 0.0125
+2026-12-06 00:02:17,107 | INFO | class_test | NORMAL recall across 5 runs: 0.9316 +/- 0.0141
+2026-12-06 00:02:17,108 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9534 +/- 0.0085
+2026-12-06 00:02:17,109 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:02:17,109 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9752 +/- 0.0049
+2026-12-06 00:02:17,110 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9916 +/- 0.0046
+2026-12-06 00:02:17,110 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9833 +/- 0.0030
+2026-12-06 00:02:17,111 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:02:17,113 | INFO | Saved output\test_eval\kermany_mscat_lite\metrics_summary_kermany_mscat_lite.csv
+2026-12-06 00:02:17,126 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_pooled_kermany_mscat_lite.csv
+2026-12-06 00:02:17,138 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_kermany_mscat_lite.csv
+2026-12-06 00:02:17,266 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_normalized_kermany_mscat_lite.csv
+2026-12-06 00:03:00,883 | INFO | Seed 42: loaded models\img_split\mscat_lite\model_42.keras
+2026-12-06 00:03:06,164 | INFO | Seed 42 test metrics: {'accuracy': '0.9778', 'precision': '0.9765', 'recall': '0.9668', 'f1': '0.9716', 'auc': '0.9928'}
+2026-12-06 00:03:06,494 | INFO | Seed 52: loaded models\img_split\mscat_lite\model_52.keras
+2026-12-06 00:03:11,676 | INFO | Seed 52 test metrics: {'accuracy': '0.9693', 'precision': '0.9727', 'recall': '0.9490', 'f1': '0.9600', 'auc': '0.9945'}
+2026-12-06 00:03:12,002 | INFO | Seed 62: loaded models\img_split\mscat_lite\model_62.keras
+2026-12-06 00:03:17,367 | INFO | Seed 62 test metrics: {'accuracy': '0.9795', 'precision': '0.9841', 'recall': '0.9640', 'f1': '0.9735', 'auc': '0.9943'}
+2026-12-06 00:03:17,699 | INFO | Seed 72: loaded models\img_split\mscat_lite\model_72.keras
+2026-12-06 00:03:22,951 | INFO | Seed 72 test metrics: {'accuracy': '0.9795', 'precision': '0.9798', 'recall': '0.9680', 'f1': '0.9737', 'auc': '0.9941'}
+2026-12-06 00:03:23,284 | INFO | Seed 82: loaded models\img_split\mscat_lite\model_82.keras
+2026-12-06 00:03:28,554 | INFO | Seed 82 test metrics: {'accuracy': '0.9710', 'precision': '0.9658', 'recall': '0.9602', 'f1': '0.9629', 'auc': '0.9934'}
+2026-12-06 00:03:28,563 | INFO | Saved output\test_eval\kermany_mscat_lite\test_runs_kermany_mscat_lite.csv
+2026-12-06 00:03:28,566 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_by_seed_kermany_mscat_lite.csv
+2026-12-06 00:03:28,568 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_by_seed_kermany_mscat_lite.csv
+2026-12-06 00:03:28,569 | INFO | overall_test | accuracy across 5 runs: 0.9754 +/- 0.0044
+2026-12-06 00:03:28,570 | INFO | overall_test | precision across 5 runs: 0.9758 +/- 0.0062
+2026-12-06 00:03:28,571 | INFO | overall_test | recall across 5 runs: 0.9616 +/- 0.0069
+2026-12-06 00:03:28,572 | INFO | overall_test | f1 across 5 runs: 0.9683 +/- 0.0057
+2026-12-06 00:03:28,572 | INFO | overall_test | auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:03:28,573 | INFO | class_test | NORMAL precision across 5 runs: 0.9763 +/- 0.0125
+2026-12-06 00:03:28,573 | INFO | class_test | NORMAL recall across 5 runs: 0.9316 +/- 0.0141
+2026-12-06 00:03:28,574 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9534 +/- 0.0085
+2026-12-06 00:03:28,574 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:03:28,575 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9752 +/- 0.0049
+2026-12-06 00:03:28,576 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9916 +/- 0.0046
+2026-12-06 00:03:28,576 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9833 +/- 0.0030
+2026-12-06 00:03:28,577 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9938 +/- 0.0006
+2026-12-06 00:03:28,579 | INFO | Saved output\test_eval\kermany_mscat_lite\metrics_summary_kermany_mscat_lite.csv
+2026-12-06 00:03:28,591 | INFO | Saved output\test_eval\kermany_mscat_lite\test_classification_report_pooled_kermany_mscat_lite.csv
+2026-12-06 00:03:28,604 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_kermany_mscat_lite.csv
+2026-12-06 00:03:28,729 | INFO | Saved output\test_eval\kermany_mscat_lite\test_confusion_matrix_pooled_normalized_kermany_mscat_lite.csv

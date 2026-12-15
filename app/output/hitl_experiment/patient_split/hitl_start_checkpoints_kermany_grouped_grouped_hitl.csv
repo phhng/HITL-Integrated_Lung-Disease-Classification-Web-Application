@@ -1,0 +1,6 @@
+dataset,ablation,seed,checkpoint,test_acc,test_f1
+kermany_grouped,grouped_hitl,42,/kaggle/input/models/phghoang/grouped-model/keras/default/1/model_42.keras,96.0976,94.9313
+kermany_grouped,grouped_hitl,52,/kaggle/input/models/phghoang/grouped-model/keras/default/1/model_52.keras,97.2358,96.3574
+kermany_grouped,grouped_hitl,62,/kaggle/input/models/phghoang/grouped-model/keras/default/1/model_62.keras,96.9106,95.8582
+kermany_grouped,grouped_hitl,72,/kaggle/input/models/phghoang/grouped-model/keras/default/1/model_72.keras,96.9106,95.8763
+kermany_grouped,grouped_hitl,82,/kaggle/input/models/phghoang/grouped-model/keras/default/1/model_82.keras,97.3984,96.5198

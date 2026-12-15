@@ -1,0 +1,6 @@
+dataset,ablation,scope,split,class,precision,recall,f1-score,support
+kermany,effnetb0,pooled,test,NORMAL,0.9529,0.9481,0.9505,790.0000
+kermany,effnetb0,pooled,test,PNEUMONIA,0.9809,0.9827,0.9818,2140.0000
+kermany,effnetb0,pooled,test,accuracy,0.9734,0.9734,0.9734,0.9734
+kermany,effnetb0,pooled,test,macro avg,0.9669,0.9654,0.9662,2930.0000
+kermany,effnetb0,pooled,test,weighted avg,0.9733,0.9734,0.9734,2930.0000

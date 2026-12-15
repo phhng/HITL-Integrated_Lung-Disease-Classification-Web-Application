@@ -1,0 +1,3 @@
+dataset,ablation,scope,split,unit,true_class,NORMAL,PNEUMONIA
+kermany_grouped,baseline,pooled,test,count,NORMAL,727,58
+kermany_grouped,baseline,pooled,test,count,PNEUMONIA,48,2242

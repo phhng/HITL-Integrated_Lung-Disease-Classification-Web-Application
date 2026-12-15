@@ -1,0 +1,5 @@
+dataset,ablation,scope,split,unit,true_class,COVID,Lung_Opacity,Normal,Viral Pneumonia
+rahman,mscat-lite,pooled_normalized,test,proportion,COVID,0.9751,0.0149,0.0088,0.0011
+rahman,mscat-lite,pooled_normalized,test,proportion,Lung_Opacity,0.0143,0.9050,0.0807,0.0000
+rahman,mscat-lite,pooled_normalized,test,proportion,Normal,0.0132,0.0550,0.9284,0.0035
+rahman,mscat-lite,pooled_normalized,test,proportion,Viral Pneumonia,0.0433,0.0224,0.0672,0.8672

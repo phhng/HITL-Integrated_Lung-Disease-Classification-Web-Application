@@ -1,0 +1,22 @@
+dataset,ablation,scope,class_name,metric,mean,std,runs
+rahman,ms-lite,overall_test,,accuracy,0.7164,0.0451,5
+rahman,ms-lite,overall_test,,precision,0.7799,0.0280,5
+rahman,ms-lite,overall_test,,recall,0.6577,0.0685,5
+rahman,ms-lite,overall_test,,f1,0.6363,0.0897,5
+rahman,ms-lite,overall_test,,micro_auc,0.9137,0.0244,5
+rahman,ms-lite,class_test,COVID,precision,0.6057,0.0993,5
+rahman,ms-lite,class_test,COVID,recall,0.9768,0.0208,5
+rahman,ms-lite,class_test,COVID,f1-score,0.7418,0.0777,5
+rahman,ms-lite,class_test,COVID,roc_auc,0.9866,0.0059,5
+rahman,ms-lite,class_test,Lung_Opacity,precision,0.7348,0.1121,5
+rahman,ms-lite,class_test,Lung_Opacity,recall,0.6292,0.1244,5
+rahman,ms-lite,class_test,Lung_Opacity,f1-score,0.6586,0.0301,5
+rahman,ms-lite,class_test,Lung_Opacity,roc_auc,0.8725,0.0215,5
+rahman,ms-lite,class_test,Normal,precision,0.8111,0.0358,5
+rahman,ms-lite,class_test,Normal,recall,0.7309,0.1355,5
+rahman,ms-lite,class_test,Normal,f1-score,0.7581,0.0732,5
+rahman,ms-lite,class_test,Normal,roc_auc,0.8666,0.0135,5
+rahman,ms-lite,class_test,Viral Pneumonia,precision,0.9681,0.0393,5
+rahman,ms-lite,class_test,Viral Pneumonia,recall,0.2940,0.2457,5
+rahman,ms-lite,class_test,Viral Pneumonia,f1-score,0.3865,0.3106,5
+rahman,ms-lite,class_test,Viral Pneumonia,roc_auc,0.9669,0.0346,5

@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,auc
+kermany,baseline,42,0.9727,0.9621,0.9693,0.9656,0.9929
+kermany,baseline,52,0.9642,0.9479,0.9635,0.9553,0.9948
+kermany,baseline,62,0.9693,0.9594,0.9630,0.9612,0.9923
+kermany,baseline,72,0.9693,0.9610,0.9610,0.9610,0.9890
+kermany,baseline,82,0.9539,0.9320,0.9565,0.9432,0.9954

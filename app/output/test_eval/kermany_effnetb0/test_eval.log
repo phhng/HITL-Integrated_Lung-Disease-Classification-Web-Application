@@ -1,0 +1,46 @@
+2026-12-10 11:46:26,142 | INFO | Dataset 'kermany' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-10 11:46:28,533 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 11:46:28,829 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 11:46:29,130 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 11:46:29,255 | INFO | Patch input: False (model_dir=models/LWmodel/effnetb0)
+2026-12-10 11:46:29,255 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:46:29,256 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 11:46:31,595 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 11:46:31,885 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 11:46:32,174 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 11:46:32,274 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 11:46:34,889 | INFO | Seed 42: loaded models\LWmodel\effnetb0\model_42.keras
+2026-12-10 11:46:34,889 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:46:47,775 | INFO | Seed 42 test metrics: {'accuracy': '0.9761', 'precision': '0.9648', 'recall': '0.9757', 'f1': '0.9700', 'auc': '0.9965'}
+2026-12-10 11:46:49,671 | INFO | Seed 52: loaded models\LWmodel\effnetb0\model_52.keras
+2026-12-10 11:46:49,672 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:47:01,130 | INFO | Seed 52 test metrics: {'accuracy': '0.9744', 'precision': '0.9666', 'recall': '0.9685', 'f1': '0.9676', 'auc': '0.9961'}
+2026-12-10 11:47:03,274 | INFO | Seed 62: loaded models\LWmodel\effnetb0\model_62.keras
+2026-12-10 11:47:03,275 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:47:13,537 | INFO | Seed 62 test metrics: {'accuracy': '0.9761', 'precision': '0.9733', 'recall': '0.9657', 'f1': '0.9694', 'auc': '0.9910'}
+2026-12-10 11:47:15,871 | INFO | Seed 72: loaded models\LWmodel\effnetb0\model_72.keras
+2026-12-10 11:47:15,872 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:47:26,688 | INFO | Seed 72 test metrics: {'accuracy': '0.9693', 'precision': '0.9664', 'recall': '0.9550', 'f1': '0.9605', 'auc': '0.9958'}
+2026-12-10 11:47:28,723 | INFO | Seed 82: loaded models\LWmodel\effnetb0\model_82.keras
+2026-12-10 11:47:28,723 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:47:39,687 | INFO | Seed 82 test metrics: {'accuracy': '0.9710', 'precision': '0.9640', 'recall': '0.9622', 'f1': '0.9631', 'auc': '0.9954'}
+2026-12-10 11:47:39,695 | INFO | Saved output\test_eval\kermany_effnetb0\test_runs_kermany_effnetb0.csv
+2026-12-10 11:47:39,697 | INFO | Saved output\test_eval\kermany_effnetb0\test_classification_report_by_seed_kermany_effnetb0.csv
+2026-12-10 11:47:39,699 | INFO | Saved output\test_eval\kermany_effnetb0\test_confusion_matrix_by_seed_kermany_effnetb0.csv
+2026-12-10 11:47:39,700 | INFO | overall_test | accuracy across 5 runs: 0.9734 +/- 0.0028
+2026-12-10 11:47:39,702 | INFO | overall_test | precision across 5 runs: 0.9670 +/- 0.0033
+2026-12-10 11:47:39,702 | INFO | overall_test | recall across 5 runs: 0.9654 +/- 0.0068
+2026-12-10 11:47:39,703 | INFO | overall_test | f1 across 5 runs: 0.9661 +/- 0.0037
+2026-12-10 11:47:39,703 | INFO | overall_test | auc across 5 runs: 0.9949 +/- 0.0020
+2026-12-10 11:47:39,704 | INFO | class_test | NORMAL precision across 5 runs: 0.9532 +/- 0.0099
+2026-12-10 11:47:39,704 | INFO | class_test | NORMAL recall across 5 runs: 0.9481 +/- 0.0167
+2026-12-10 11:47:39,705 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9505 +/- 0.0056
+2026-12-10 11:47:39,706 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9949 +/- 0.0020
+2026-12-10 11:47:39,706 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9809 +/- 0.0060
+2026-12-10 11:47:39,707 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9827 +/- 0.0041
+2026-12-10 11:47:39,707 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9818 +/- 0.0018
+2026-12-10 11:47:39,707 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9949 +/- 0.0020
+2026-12-10 11:47:39,913 | INFO | Saved output\test_eval\kermany_effnetb0\metrics_summary_kermany_effnetb0.csv
+2026-12-10 11:47:39,928 | INFO | Saved output\test_eval\kermany_effnetb0\test_classification_report_pooled_kermany_effnetb0.csv
+2026-12-10 11:47:39,939 | INFO | Saved output\test_eval\kermany_effnetb0\test_confusion_matrix_pooled_kermany_effnetb0.csv
+2026-12-10 11:47:40,063 | INFO | Saved output\test_eval\kermany_effnetb0\test_confusion_matrix_pooled_normalized_kermany_effnetb0.csv

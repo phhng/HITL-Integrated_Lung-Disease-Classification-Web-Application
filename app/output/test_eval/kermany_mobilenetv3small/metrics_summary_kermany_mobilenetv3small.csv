@@ -1,0 +1,14 @@
+dataset,ablation,scope,class_name,metric,mean,std,runs
+kermany,mobilenetv3small,overall_test,,accuracy,0.9758,0.0029,5
+kermany,mobilenetv3small,overall_test,,precision,0.9677,0.0039,5
+kermany,mobilenetv3small,overall_test,,recall,0.9710,0.0038,5
+kermany,mobilenetv3small,overall_test,,f1,0.9693,0.0037,5
+kermany,mobilenetv3small,overall_test,,auc,0.9965,0.0005,5
+kermany,mobilenetv3small,class_test,NORMAL,precision,0.9500,0.0066,5
+kermany,mobilenetv3small,class_test,NORMAL,recall,0.9608,0.0062,5
+kermany,mobilenetv3small,class_test,NORMAL,f1-score,0.9553,0.0054,5
+kermany,mobilenetv3small,class_test,NORMAL,roc_auc,0.9965,0.0005,5
+kermany,mobilenetv3small,class_test,PNEUMONIA,precision,0.9855,0.0023,5
+kermany,mobilenetv3small,class_test,PNEUMONIA,recall,0.9813,0.0026,5
+kermany,mobilenetv3small,class_test,PNEUMONIA,f1-score,0.9834,0.0020,5
+kermany,mobilenetv3small,class_test,PNEUMONIA,roc_auc,0.9965,0.0005,5

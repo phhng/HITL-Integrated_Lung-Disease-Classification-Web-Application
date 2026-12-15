@@ -1,0 +1,21 @@
+dataset,ablation,seed,split,unit,true_class,COVID,Lung_Opacity,Normal,Viral Pneumonia
+rahman,baseline,42,test,count,COVID,356,3,2,1
+rahman,baseline,42,test,count,Lung_Opacity,16,516,70,0
+rahman,baseline,42,test,count,Normal,10,37,969,3
+rahman,baseline,42,test,count,Viral Pneumonia,4,3,11,116
+rahman,baseline,52,test,count,COVID,356,5,1,0
+rahman,baseline,52,test,count,Lung_Opacity,5,539,58,0
+rahman,baseline,52,test,count,Normal,4,41,971,3
+rahman,baseline,52,test,count,Viral Pneumonia,3,1,11,119
+rahman,baseline,62,test,count,COVID,357,3,1,1
+rahman,baseline,62,test,count,Lung_Opacity,6,543,53,0
+rahman,baseline,62,test,count,Normal,11,45,956,7
+rahman,baseline,62,test,count,Viral Pneumonia,2,2,7,123
+rahman,baseline,72,test,count,COVID,329,23,8,2
+rahman,baseline,72,test,count,Lung_Opacity,4,549,49,0
+rahman,baseline,72,test,count,Normal,7,62,944,6
+rahman,baseline,72,test,count,Viral Pneumonia,0,5,7,122
+rahman,baseline,82,test,count,COVID,351,6,4,1
+rahman,baseline,82,test,count,Lung_Opacity,9,528,65,0
+rahman,baseline,82,test,count,Normal,9,29,973,8
+rahman,baseline,82,test,count,Viral Pneumonia,0,1,9,124

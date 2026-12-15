@@ -1,0 +1,26 @@
+dataset,ablation,seed,split,class,precision,recall,f1-score,support
+kermany_grouped,baseline,42,test,NORMAL,0.9427,0.9427,0.9427,157.0000
+kermany_grouped,baseline,42,test,PNEUMONIA,0.9803,0.9803,0.9803,458.0000
+kermany_grouped,baseline,42,test,accuracy,0.9707,0.9707,0.9707,0.9707
+kermany_grouped,baseline,42,test,macro avg,0.9615,0.9615,0.9615,615.0000
+kermany_grouped,baseline,42,test,weighted avg,0.9707,0.9707,0.9707,615.0000
+kermany_grouped,baseline,52,test,NORMAL,0.9796,0.9172,0.9474,157.0000
+kermany_grouped,baseline,52,test,PNEUMONIA,0.9722,0.9934,0.9827,458.0000
+kermany_grouped,baseline,52,test,accuracy,0.9740,0.9740,0.9740,0.9740
+kermany_grouped,baseline,52,test,macro avg,0.9759,0.9553,0.9650,615.0000
+kermany_grouped,baseline,52,test,weighted avg,0.9741,0.9740,0.9737,615.0000
+kermany_grouped,baseline,62,test,NORMAL,0.9286,0.9108,0.9196,157.0000
+kermany_grouped,baseline,62,test,PNEUMONIA,0.9696,0.9760,0.9728,458.0000
+kermany_grouped,baseline,62,test,accuracy,0.9593,0.9593,0.9593,0.9593
+kermany_grouped,baseline,62,test,macro avg,0.9491,0.9434,0.9462,615.0000
+kermany_grouped,baseline,62,test,weighted avg,0.9591,0.9593,0.9592,615.0000
+kermany_grouped,baseline,72,test,NORMAL,0.9355,0.9236,0.9295,157.0000
+kermany_grouped,baseline,72,test,PNEUMONIA,0.9739,0.9782,0.9760,458.0000
+kermany_grouped,baseline,72,test,accuracy,0.9642,0.9642,0.9642,0.9642
+kermany_grouped,baseline,72,test,macro avg,0.9547,0.9509,0.9528,615.0000
+kermany_grouped,baseline,72,test,weighted avg,0.9641,0.9642,0.9642,615.0000
+kermany_grouped,baseline,82,test,NORMAL,0.9074,0.9363,0.9216,157.0000
+kermany_grouped,baseline,82,test,PNEUMONIA,0.9779,0.9672,0.9726,458.0000
+kermany_grouped,baseline,82,test,accuracy,0.9593,0.9593,0.9593,0.9593
+kermany_grouped,baseline,82,test,macro avg,0.9427,0.9518,0.9471,615.0000
+kermany_grouped,baseline,82,test,weighted avg,0.9599,0.9593,0.9596,615.0000

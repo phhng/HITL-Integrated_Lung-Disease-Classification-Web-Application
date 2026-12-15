@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,auc
+kermany,classweight,42,0.9744,0.9762,0.9585,0.9669,0.9923
+kermany,classweight,52,0.9676,0.9652,0.9519,0.9582,0.9952
+kermany,classweight,62,0.9710,0.9677,0.9582,0.9628,0.9935
+kermany,classweight,72,0.9693,0.9563,0.9670,0.9615,0.9943
+kermany,classweight,82,0.9761,0.9753,0.9637,0.9693,0.9947

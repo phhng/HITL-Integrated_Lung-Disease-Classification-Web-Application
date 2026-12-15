@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,micro_auc
+rahman,mscat-lite,42,0.9381,0.9417,0.9432,0.9415,0.9933
+rahman,mscat-lite,52,0.9381,0.9452,0.9390,0.9418,0.9933
+rahman,mscat-lite,62,0.9353,0.9530,0.9251,0.9369,0.9908
+rahman,mscat-lite,72,0.9258,0.9252,0.9350,0.9280,0.9915
+rahman,mscat-lite,82,0.9391,0.9416,0.9456,0.9431,0.9931

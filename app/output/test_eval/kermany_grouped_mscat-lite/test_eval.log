@@ -1,0 +1,46 @@
+2026-12-06 10:02:03,377 | INFO | Dataset 'kermany_grouped' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-06 10:02:05,652 | INFO | Loaded kermany_grouped train split: 4647 images; labels={'PNEUMONIA': 3387, 'NORMAL': 1260}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_train.csv
+2026-12-06 10:02:05,940 | INFO | Loaded kermany_grouped val split: 594 images; labels={'PNEUMONIA': 428, 'NORMAL': 166}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_val.csv
+2026-12-06 10:02:06,240 | INFO | Loaded kermany_grouped test split: 615 images; labels={'PNEUMONIA': 458, 'NORMAL': 157}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_test.csv
+2026-12-06 10:02:06,337 | INFO | Patch input: False (model_dir=models/grouped_split/mscat-lite)
+2026-12-06 10:02:06,338 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:06,339 | INFO | Data loaded: train=4647, validation=594, test=615
+2026-12-06 10:02:08,520 | INFO | Loaded kermany_grouped train split: 4647 images; labels={'PNEUMONIA': 3387, 'NORMAL': 1260}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_train.csv
+2026-12-06 10:02:08,801 | INFO | Loaded kermany_grouped val split: 594 images; labels={'PNEUMONIA': 428, 'NORMAL': 166}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_val.csv
+2026-12-06 10:02:09,092 | INFO | Loaded kermany_grouped test split: 615 images; labels={'PNEUMONIA': 458, 'NORMAL': 157}; source=D:\DATN\csv_dataset\kermany_grouped\gkermany_seed42_test.csv
+2026-12-06 10:02:09,184 | INFO | Data loaded: train=4647, validation=594, test=615
+2026-12-06 10:02:09,610 | INFO | Seed 42: loaded models\grouped_split\mscat-lite\model_42.keras
+2026-12-06 10:02:09,611 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:14,801 | INFO | Seed 42 test metrics: {'accuracy': '0.9724', 'precision': '0.9684', 'recall': '0.9584', 'f1': '0.9633', 'auc': '0.9937'}
+2026-12-06 10:02:15,232 | INFO | Seed 52: loaded models\grouped_split\mscat-lite\model_52.keras
+2026-12-06 10:02:15,233 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:20,398 | INFO | Seed 52 test metrics: {'accuracy': '0.9675', 'precision': '0.9609', 'recall': '0.9530', 'f1': '0.9569', 'auc': '0.9934'}
+2026-12-06 10:02:20,730 | INFO | Seed 62: loaded models\grouped_split\mscat-lite\model_62.keras
+2026-12-06 10:02:20,731 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:25,839 | INFO | Seed 62 test metrics: {'accuracy': '0.9756', 'precision': '0.9728', 'recall': '0.9627', 'f1': '0.9676', 'auc': '0.9924'}
+2026-12-06 10:02:26,221 | INFO | Seed 72: loaded models\grouped_split\mscat-lite\model_72.keras
+2026-12-06 10:02:26,222 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:31,335 | INFO | Seed 72 test metrics: {'accuracy': '0.9675', 'precision': '0.9692', 'recall': '0.9447', 'f1': '0.9561', 'auc': '0.9925'}
+2026-12-06 10:02:31,746 | INFO | Seed 82: loaded models\grouped_split\mscat-lite\model_82.keras
+2026-12-06 10:02:31,747 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 10:02:36,871 | INFO | Seed 82 test metrics: {'accuracy': '0.9756', 'precision': '0.9728', 'recall': '0.9627', 'f1': '0.9676', 'auc': '0.9934'}
+2026-12-06 10:02:36,880 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_runs_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:36,924 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_classification_report_by_seed_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:36,926 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_confusion_matrix_by_seed_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:36,927 | INFO | overall_test | accuracy across 5 runs: 0.9717 +/- 0.0037
+2026-12-06 10:02:36,928 | INFO | overall_test | precision across 5 runs: 0.9688 +/- 0.0043
+2026-12-06 10:02:36,928 | INFO | overall_test | recall across 5 runs: 0.9563 +/- 0.0068
+2026-12-06 10:02:36,929 | INFO | overall_test | f1 across 5 runs: 0.9623 +/- 0.0050
+2026-12-06 10:02:36,930 | INFO | overall_test | auc across 5 runs: 0.9931 +/- 0.0005
+2026-12-06 10:02:36,930 | INFO | class_test | NORMAL precision across 5 runs: 0.9630 +/- 0.0085
+2026-12-06 10:02:36,931 | INFO | class_test | NORMAL recall across 5 runs: 0.9248 +/- 0.0142
+2026-12-06 10:02:36,931 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9434 +/- 0.0076
+2026-12-06 10:02:36,932 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9931 +/- 0.0005
+2026-12-06 10:02:36,932 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9746 +/- 0.0046
+2026-12-06 10:02:36,933 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9878 +/- 0.0030
+2026-12-06 10:02:36,933 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9811 +/- 0.0024
+2026-12-06 10:02:36,934 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9931 +/- 0.0005
+2026-12-06 10:02:36,936 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\metrics_summary_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:36,950 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_classification_report_pooled_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:36,962 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_confusion_matrix_pooled_kermany_grouped_mscat-lite.csv
+2026-12-06 10:02:37,083 | INFO | Saved output\test_eval\kermany_grouped_mscat-lite\test_confusion_matrix_pooled_normalized_kermany_grouped_mscat-lite.csv

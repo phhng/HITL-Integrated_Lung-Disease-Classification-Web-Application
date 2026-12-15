@@ -1,0 +1,36 @@
+dataset,ablation,seed,split,class,precision,recall,f1-score,support
+rahman,baseline,42,test,COVID,0.9223,0.9834,0.9519,362.0000
+rahman,baseline,42,test,Lung_Opacity,0.9231,0.8571,0.8889,602.0000
+rahman,baseline,42,test,Normal,0.9211,0.9509,0.9358,1019.0000
+rahman,baseline,42,test,Viral Pneumonia,0.9667,0.8657,0.9134,134.0000
+rahman,baseline,42,test,accuracy,0.9244,0.9244,0.9244,0.9244
+rahman,baseline,42,test,macro avg,0.9333,0.9143,0.9225,2117.0000
+rahman,baseline,42,test,weighted avg,0.9247,0.9244,0.9238,2117.0000
+rahman,baseline,52,test,COVID,0.9674,0.9834,0.9753,362.0000
+rahman,baseline,52,test,Lung_Opacity,0.9198,0.8953,0.9074,602.0000
+rahman,baseline,52,test,Normal,0.9328,0.9529,0.9427,1019.0000
+rahman,baseline,52,test,Viral Pneumonia,0.9754,0.8881,0.9297,134.0000
+rahman,baseline,52,test,accuracy,0.9376,0.9376,0.9376,0.9376
+rahman,baseline,52,test,macro avg,0.9488,0.9299,0.9388,2117.0000
+rahman,baseline,52,test,weighted avg,0.9377,0.9376,0.9374,2117.0000
+rahman,baseline,62,test,COVID,0.9495,0.9862,0.9675,362.0000
+rahman,baseline,62,test,Lung_Opacity,0.9157,0.9020,0.9088,602.0000
+rahman,baseline,62,test,Normal,0.9400,0.9382,0.9391,1019.0000
+rahman,baseline,62,test,Viral Pneumonia,0.9389,0.9179,0.9283,134.0000
+rahman,baseline,62,test,accuracy,0.9348,0.9348,0.9348,0.9348
+rahman,baseline,62,test,macro avg,0.9360,0.9361,0.9359,2117.0000
+rahman,baseline,62,test,weighted avg,0.9346,0.9348,0.9346,2117.0000
+rahman,baseline,72,test,COVID,0.9676,0.9088,0.9373,362.0000
+rahman,baseline,72,test,Lung_Opacity,0.8592,0.9120,0.8848,602.0000
+rahman,baseline,72,test,Normal,0.9365,0.9264,0.9314,1019.0000
+rahman,baseline,72,test,Viral Pneumonia,0.9385,0.9104,0.9242,134.0000
+rahman,baseline,72,test,accuracy,0.9183,0.9183,0.9183,0.9183
+rahman,baseline,72,test,macro avg,0.9254,0.9144,0.9194,2117.0000
+rahman,baseline,72,test,weighted avg,0.9200,0.9183,0.9187,2117.0000
+rahman,baseline,82,test,COVID,0.9512,0.9696,0.9603,362.0000
+rahman,baseline,82,test,Lung_Opacity,0.9362,0.8771,0.9057,602.0000
+rahman,baseline,82,test,Normal,0.9258,0.9549,0.9401,1019.0000
+rahman,baseline,82,test,Viral Pneumonia,0.9323,0.9254,0.9288,134.0000
+rahman,baseline,82,test,accuracy,0.9334,0.9334,0.9334,0.9334
+rahman,baseline,82,test,macro avg,0.9364,0.9317,0.9337,2117.0000
+rahman,baseline,82,test,weighted avg,0.9335,0.9334,0.9331,2117.0000

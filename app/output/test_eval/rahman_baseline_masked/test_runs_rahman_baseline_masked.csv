@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,micro_auc
+rahman,baseline,42,0.8909,0.8830,0.8709,0.8719,0.9802
+rahman,baseline,52,0.9282,0.9318,0.9277,0.9285,0.9919
+rahman,baseline,62,0.9032,0.8729,0.9211,0.8942,0.9865
+rahman,baseline,72,0.9206,0.9369,0.9035,0.9187,0.9900
+rahman,baseline,82,0.9107,0.8785,0.9118,0.8936,0.9870

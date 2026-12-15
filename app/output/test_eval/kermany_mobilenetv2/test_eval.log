@@ -1,0 +1,103 @@
+2026-12-10 11:47:59,558 | INFO | Dataset 'kermany' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-10 11:48:01,874 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 11:48:02,158 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 11:48:02,447 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 11:48:02,547 | INFO | Patch input: False (model_dir=models/LWmodel/mobilenetv2)
+2026-12-10 11:48:02,548 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:02,549 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 11:48:04,810 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 11:48:05,090 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 11:48:05,375 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 11:48:05,469 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 11:48:06,985 | INFO | Seed 42: loaded models\LWmodel\mobilenetv2\model_42.keras
+2026-12-10 11:48:07,057 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:14,380 | INFO | Seed 42 test metrics: {'accuracy': '0.9181', 'precision': '0.8894', 'recall': '0.9100', 'f1': '0.8988', 'auc': '0.9746'}
+2026-12-10 11:48:15,934 | INFO | Seed 52: loaded models\LWmodel\mobilenetv2\model_52.keras
+2026-12-10 11:48:15,935 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:23,062 | INFO | Seed 52 test metrics: {'accuracy': '0.7833', 'precision': '0.8580', 'recall': '0.6021', 'f1': '0.6061', 'auc': '0.9825'}
+2026-12-10 11:48:24,571 | INFO | Seed 62: loaded models\LWmodel\mobilenetv2\model_62.keras
+2026-12-10 11:48:24,571 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:31,626 | INFO | Seed 62 test metrics: {'accuracy': '0.9556', 'precision': '0.9487', 'recall': '0.9377', 'f1': '0.9430', 'auc': '0.9897'}
+2026-12-10 11:48:33,266 | INFO | Seed 72: loaded models\LWmodel\mobilenetv2\model_72.keras
+2026-12-10 11:48:33,267 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:40,705 | INFO | Seed 72 test metrics: {'accuracy': '0.9693', 'precision': '0.9563', 'recall': '0.9670', 'f1': '0.9615', 'auc': '0.9907'}
+2026-12-10 11:48:42,201 | INFO | Seed 82: loaded models\LWmodel\mobilenetv2\model_82.keras
+2026-12-10 11:48:42,202 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 11:48:49,585 | INFO | Seed 82 test metrics: {'accuracy': '0.9642', 'precision': '0.9537', 'recall': '0.9555', 'f1': '0.9546', 'auc': '0.9898'}
+2026-12-10 11:48:49,593 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_runs_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,761 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_classification_report_by_seed_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,763 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_by_seed_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,764 | INFO | overall_test | accuracy across 5 runs: 0.9181 +/- 0.0698
+2026-12-10 11:48:49,765 | INFO | overall_test | precision across 5 runs: 0.9212 +/- 0.0401
+2026-12-10 11:48:49,766 | INFO | overall_test | recall across 5 runs: 0.8745 +/- 0.1375
+2026-12-10 11:48:49,766 | INFO | overall_test | f1 across 5 runs: 0.8728 +/- 0.1351
+2026-12-10 11:48:49,767 | INFO | overall_test | auc across 5 runs: 0.9855 +/- 0.0062
+2026-12-10 11:48:49,767 | INFO | class_test | NORMAL precision across 5 runs: 0.9109 +/- 0.0459
+2026-12-10 11:48:49,768 | INFO | class_test | NORMAL recall across 5 runs: 0.7797 +/- 0.2866
+2026-12-10 11:48:49,768 | INFO | class_test | NORMAL f1-score across 5 runs: 0.7981 +/- 0.2302
+2026-12-10 11:48:49,769 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9855 +/- 0.0062
+2026-12-10 11:48:49,769 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9315 +/- 0.0798
+2026-12-10 11:48:49,770 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9692 +/- 0.0224
+2026-12-10 11:48:49,770 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9475 +/- 0.0406
+2026-12-10 11:48:49,771 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9855 +/- 0.0062
+2026-12-10 11:48:49,801 | INFO | Saved output\test_eval\kermany_mobilenetv2\metrics_summary_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,814 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_classification_report_pooled_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,847 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_pooled_kermany_mobilenetv2.csv
+2026-12-10 11:48:49,968 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_pooled_normalized_kermany_mobilenetv2.csv
+2026-12-10 23:30:47,119 | INFO | Dataset 'kermany' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-10 23:30:49,531 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 23:30:49,818 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 23:30:50,109 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 23:30:50,211 | INFO | Patch input: False (model_dir=models/LWmodel/mobilenetv2)
+2026-12-10 23:30:50,212 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:30:50,213 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 23:30:52,450 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 23:30:52,729 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 23:30:53,011 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 23:30:53,108 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 23:31:18,548 | INFO | Dataset 'kermany' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-10 23:31:20,800 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 23:31:21,080 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 23:31:21,373 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 23:31:21,471 | INFO | Patch input: False (model_dir=models/LWmodel/mobilenetv2)
+2026-12-10 23:31:21,472 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:31:21,472 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 23:31:23,716 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-10 23:31:24,000 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-10 23:31:24,285 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-10 23:31:24,379 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-10 23:31:25,328 | INFO | Seed 42: loaded models\LWmodel\mobilenetv2\model_42.keras
+2026-12-10 23:31:25,329 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:31:33,055 | INFO | Seed 42 test metrics: {'accuracy': '0.9795', 'precision': '0.9706', 'recall': '0.9780', 'f1': '0.9742', 'auc': '0.9969'}
+2026-12-10 23:31:34,013 | INFO | Seed 52: loaded models\LWmodel\mobilenetv2\model_52.keras
+2026-12-10 23:31:34,015 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:31:41,370 | INFO | Seed 52 test metrics: {'accuracy': '0.9778', 'precision': '0.9693', 'recall': '0.9748', 'f1': '0.9720', 'auc': '0.9970'}
+2026-12-10 23:31:42,340 | INFO | Seed 62: loaded models\LWmodel\mobilenetv2\model_62.keras
+2026-12-10 23:31:42,341 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:31:49,802 | INFO | Seed 62 test metrics: {'accuracy': '0.9744', 'precision': '0.9650', 'recall': '0.9705', 'f1': '0.9677', 'auc': '0.9961'}
+2026-12-10 23:31:50,768 | INFO | Seed 72: loaded models\LWmodel\mobilenetv2\model_72.keras
+2026-12-10 23:31:50,769 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:31:59,054 | INFO | Seed 72 test metrics: {'accuracy': '0.9727', 'precision': '0.9591', 'recall': '0.9733', 'f1': '0.9659', 'auc': '0.9970'}
+2026-12-10 23:32:00,125 | INFO | Seed 82: loaded models\LWmodel\mobilenetv2\model_82.keras
+2026-12-10 23:32:00,126 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-10 23:32:07,845 | INFO | Seed 82 test metrics: {'accuracy': '0.9744', 'precision': '0.9666', 'recall': '0.9685', 'f1': '0.9676', 'auc': '0.9947'}
+2026-12-10 23:32:07,853 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_runs_kermany_mobilenetv2.csv
+2026-12-10 23:32:07,856 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_classification_report_by_seed_kermany_mobilenetv2.csv
+2026-12-10 23:32:07,858 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_by_seed_kermany_mobilenetv2.csv
+2026-12-10 23:32:07,860 | INFO | overall_test | accuracy across 5 runs: 0.9758 +/- 0.0025
+2026-12-10 23:32:07,860 | INFO | overall_test | precision across 5 runs: 0.9661 +/- 0.0040
+2026-12-10 23:32:07,861 | INFO | overall_test | recall across 5 runs: 0.9730 +/- 0.0033
+2026-12-10 23:32:07,862 | INFO | overall_test | f1 across 5 runs: 0.9695 +/- 0.0031
+2026-12-10 23:32:07,862 | INFO | overall_test | auc across 5 runs: 0.9964 +/- 0.0009
+2026-12-10 23:32:07,863 | INFO | class_test | NORMAL precision across 5 runs: 0.9445 +/- 0.0087
+2026-12-10 23:32:07,864 | INFO | class_test | NORMAL recall across 5 runs: 0.9671 +/- 0.0074
+2026-12-10 23:32:07,865 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9556 +/- 0.0045
+2026-12-10 23:32:07,866 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9964 +/- 0.0009
+2026-12-10 23:32:07,866 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9878 +/- 0.0027
+2026-12-10 23:32:07,867 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9790 +/- 0.0036
+2026-12-10 23:32:07,868 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9833 +/- 0.0017
+2026-12-10 23:32:07,868 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9964 +/- 0.0009
+2026-12-10 23:32:07,870 | INFO | Saved output\test_eval\kermany_mobilenetv2\metrics_summary_kermany_mobilenetv2.csv
+2026-12-10 23:32:07,883 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_classification_report_pooled_kermany_mobilenetv2.csv
+2026-12-10 23:32:07,896 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_pooled_kermany_mobilenetv2.csv
+2026-12-10 23:32:08,022 | INFO | Saved output\test_eval\kermany_mobilenetv2\test_confusion_matrix_pooled_normalized_kermany_mobilenetv2.csv

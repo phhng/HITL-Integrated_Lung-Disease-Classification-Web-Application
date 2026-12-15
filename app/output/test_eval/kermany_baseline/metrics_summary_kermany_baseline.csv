@@ -1,0 +1,14 @@
+dataset,ablation,scope,class_name,metric,mean,std,runs
+kermany,baseline,overall_test,,accuracy,0.9659,0.0066,5
+kermany,baseline,overall_test,,precision,0.9525,0.0114,5
+kermany,baseline,overall_test,,recall,0.9627,0.0042,5
+kermany,baseline,overall_test,,f1,0.9572,0.0078,5
+kermany,baseline,overall_test,,auc,0.9929,0.0023,5
+kermany,baseline,class_test,NORMAL,precision,0.9215,0.0244,5
+kermany,baseline,class_test,NORMAL,recall,0.9557,0.0080,5
+kermany,baseline,class_test,NORMAL,f1-score,0.9380,0.0108,5
+kermany,baseline,class_test,NORMAL,roc_auc,0.9929,0.0023,5
+kermany,baseline,class_test,PNEUMONIA,precision,0.9834,0.0028,5
+kermany,baseline,class_test,PNEUMONIA,recall,0.9696,0.0106,5
+kermany,baseline,class_test,PNEUMONIA,f1-score,0.9764,0.0047,5
+kermany,baseline,class_test,PNEUMONIA,roc_auc,0.9929,0.0023,5

@@ -1,0 +1,13 @@
+dataset,ablation,label_noise,iteration,mean_diff,std_diff,seeds_hard_better,seeds,comparison,metric
+kermany_grouped,grouped_hitl,0.0000,1,0.1951,0.9298,3,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.0000,2,-0.1301,1.3230,1,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.0000,3,-0.0325,0.5319,3,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.1000,1,0.1301,0.2909,4,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.1000,2,0.0325,0.1781,1,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.1000,3,0.2602,0.5817,1,5,hard - random,acc_after
+kermany_grouped,grouped_hitl,0.0000,1,0.2422,1.3556,3,5,hard - random,f1_after
+kermany_grouped,grouped_hitl,0.0000,2,-0.3017,1.7603,1,5,hard - random,f1_after
+kermany_grouped,grouped_hitl,0.0000,3,0.0332,0.7794,3,5,hard - random,f1_after
+kermany_grouped,grouped_hitl,0.1000,1,0.1778,0.4279,4,5,hard - random,f1_after
+kermany_grouped,grouped_hitl,0.1000,2,0.0346,0.2226,1,5,hard - random,f1_after
+kermany_grouped,grouped_hitl,0.1000,3,0.3894,0.8608,2,5,hard - random,f1_after

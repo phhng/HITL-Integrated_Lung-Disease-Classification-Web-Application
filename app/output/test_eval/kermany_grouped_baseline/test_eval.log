@@ -1,0 +1,35 @@
+2026-12-06 09:55:15,185 | INFO | Seed 42: loaded models\grouped_split\baseline\model_42.keras
+2026-12-06 09:55:15,298 | INFO | Model inputs: 2; dataset element: ((TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None, 784, 192), dtype=tf.float32, name=None)), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 09:55:24,123 | INFO | Seed 42 test metrics: {'accuracy': '0.9707', 'precision': '0.9615', 'recall': '0.9615', 'f1': '0.9615', 'auc': '0.9928'}
+2026-12-06 09:55:24,713 | INFO | Seed 52: loaded models\grouped_split\baseline\model_52.keras
+2026-12-06 09:55:24,726 | INFO | Model inputs: 2; dataset element: ((TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None, 784, 192), dtype=tf.float32, name=None)), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 09:55:29,779 | INFO | Seed 52 test metrics: {'accuracy': '0.9740', 'precision': '0.9759', 'recall': '0.9553', 'f1': '0.9650', 'auc': '0.9922'}
+2026-12-06 09:55:30,341 | INFO | Seed 62: loaded models\grouped_split\baseline\model_62.keras
+2026-12-06 09:55:30,355 | INFO | Model inputs: 2; dataset element: ((TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None, 784, 192), dtype=tf.float32, name=None)), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 09:55:35,382 | INFO | Seed 62 test metrics: {'accuracy': '0.9593', 'precision': '0.9491', 'recall': '0.9434', 'f1': '0.9462', 'auc': '0.9872'}
+2026-12-06 09:55:35,948 | INFO | Seed 72: loaded models\grouped_split\baseline\model_72.keras
+2026-12-06 09:55:35,962 | INFO | Model inputs: 2; dataset element: ((TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None, 784, 192), dtype=tf.float32, name=None)), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 09:55:41,059 | INFO | Seed 72 test metrics: {'accuracy': '0.9642', 'precision': '0.9547', 'recall': '0.9509', 'f1': '0.9528', 'auc': '0.9866'}
+2026-12-06 09:55:41,702 | INFO | Seed 82: loaded models\grouped_split\baseline\model_82.keras
+2026-12-06 09:55:41,715 | INFO | Model inputs: 2; dataset element: ((TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None, 784, 192), dtype=tf.float32, name=None)), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 09:55:46,728 | INFO | Seed 82 test metrics: {'accuracy': '0.9593', 'precision': '0.9427', 'recall': '0.9518', 'f1': '0.9471', 'auc': '0.9913'}
+2026-12-06 09:55:46,779 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_runs_kermany_grouped_baseline.csv
+2026-12-06 09:55:46,793 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_classification_report_by_seed_kermany_grouped_baseline.csv
+2026-12-06 09:55:46,795 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_confusion_matrix_by_seed_kermany_grouped_baseline.csv
+2026-12-06 09:55:46,797 | INFO | overall_test | accuracy across 5 runs: 0.9655 +/- 0.0059
+2026-12-06 09:55:46,798 | INFO | overall_test | precision across 5 runs: 0.9568 +/- 0.0114
+2026-12-06 09:55:46,798 | INFO | overall_test | recall across 5 runs: 0.9526 +/- 0.0059
+2026-12-06 09:55:46,799 | INFO | overall_test | f1 across 5 runs: 0.9545 +/- 0.0076
+2026-12-06 09:55:46,799 | INFO | overall_test | auc across 5 runs: 0.9901 +/- 0.0026
+2026-12-06 09:55:46,800 | INFO | class_test | NORMAL precision across 5 runs: 0.9387 +/- 0.0236
+2026-12-06 09:55:46,801 | INFO | class_test | NORMAL recall across 5 runs: 0.9261 +/- 0.0118
+2026-12-06 09:55:46,801 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9322 +/- 0.0111
+2026-12-06 09:55:46,802 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9901 +/- 0.0026
+2026-12-06 09:55:46,803 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9748 +/- 0.0039
+2026-12-06 09:55:46,804 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9790 +/- 0.0085
+2026-12-06 09:55:46,805 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9769 +/- 0.0041
+2026-12-06 09:55:46,805 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9901 +/- 0.0026
+2026-12-06 09:55:46,808 | INFO | Saved output\test_eval\kermany_grouped_baseline\metrics_summary_kermany_grouped_baseline.csv
+2026-12-06 09:55:46,844 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_classification_report_pooled_kermany_grouped_baseline.csv
+2026-12-06 09:55:46,858 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_confusion_matrix_pooled_kermany_grouped_baseline.csv
+2026-12-06 09:55:47,260 | INFO | Saved output\test_eval\kermany_grouped_baseline\test_confusion_matrix_pooled_normalized_kermany_grouped_baseline.csv

@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,auc
+kermany,mscat_lite,42,0.9778,0.9765,0.9668,0.9716,0.9928
+kermany,mscat_lite,52,0.9693,0.9727,0.9490,0.9600,0.9945
+kermany,mscat_lite,62,0.9795,0.9841,0.9640,0.9735,0.9943
+kermany,mscat_lite,72,0.9795,0.9798,0.9680,0.9737,0.9941
+kermany,mscat_lite,82,0.9710,0.9658,0.9602,0.9629,0.9934

@@ -1,0 +1,6 @@
+dataset,ablation,seed,checkpoint,test_acc,test_f1
+kermany,kermany_hitl,42,/kaggle/input/models/phghoang/img-split/keras/default/1/model_42.keras,98.2935,97.8071
+kermany,kermany_hitl,52,/kaggle/input/models/phghoang/img-split/keras/default/1/model_52.keras,97.4403,96.7173
+kermany,kermany_hitl,62,/kaggle/input/models/phghoang/img-split/keras/default/1/model_62.keras,97.7816,97.1666
+kermany,kermany_hitl,72,/kaggle/input/models/phghoang/img-split/keras/default/1/model_72.keras,97.9522,97.3464
+kermany,kermany_hitl,82,/kaggle/input/models/phghoang/img-split/keras/default/1/model_82.keras,97.0990,96.3098

@@ -1,0 +1,3 @@
+dataset,ablation,scope,split,unit,true_class,NORMAL,PNEUMONIA
+kermany,ms-lite,pooled_normalized,test,proportion,NORMAL,0.9418,0.0582
+kermany,ms-lite,pooled_normalized,test,proportion,PNEUMONIA,0.0098,0.9902

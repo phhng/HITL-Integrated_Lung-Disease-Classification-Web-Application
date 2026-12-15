@@ -1,0 +1,22 @@
+dataset,ablation,scope,class_name,metric,mean,std,runs
+rahman,baseline,overall_test,,accuracy,0.9107,0.0131,5
+rahman,baseline,overall_test,,precision,0.9006,0.0278,5
+rahman,baseline,overall_test,,recall,0.9070,0.0198,5
+rahman,baseline,overall_test,,f1,0.9014,0.0201,5
+rahman,baseline,overall_test,,micro_auc,0.9871,0.0040,5
+rahman,baseline,class_test,COVID,precision,0.8685,0.0405,5
+rahman,baseline,class_test,COVID,recall,0.9420,0.0238,5
+rahman,baseline,class_test,COVID,f1-score,0.9032,0.0260,5
+rahman,baseline,class_test,COVID,roc_auc,0.9928,0.0038,5
+rahman,baseline,class_test,Lung_Opacity,precision,0.9327,0.0285,5
+rahman,baseline,class_test,Lung_Opacity,recall,0.8478,0.0487,5
+rahman,baseline,class_test,Lung_Opacity,f1-score,0.8867,0.0215,5
+rahman,baseline,class_test,Lung_Opacity,roc_auc,0.9776,0.0042,5
+rahman,baseline,class_test,Normal,precision,0.9235,0.0222,5
+rahman,baseline,class_test,Normal,recall,0.9382,0.0262,5
+rahman,baseline,class_test,Normal,f1-score,0.9302,0.0060,5
+rahman,baseline,class_test,Normal,roc_auc,0.9794,0.0029,5
+rahman,baseline,class_test,Viral Pneumonia,precision,0.8777,0.0783,5
+rahman,baseline,class_test,Viral Pneumonia,recall,0.9000,0.0473,5
+rahman,baseline,class_test,Viral Pneumonia,f1-score,0.8854,0.0360,5
+rahman,baseline,class_test,Viral Pneumonia,roc_auc,0.9957,0.0031,5

@@ -1,0 +1,46 @@
+2026-12-13 08:34:39,986 | INFO | Dataset 'kermany' (paultimothymooney/chest-xray-pneumonia) available at C:\Users\dehoa\.cache\kagglehub\datasets\paultimothymooney\chest-xray-pneumonia\versions\2
+2026-12-13 08:34:42,245 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-13 08:34:42,527 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-13 08:34:42,804 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-13 08:34:42,901 | INFO | Patch input: False (model_dir=models/focallossalp)
+2026-12-13 08:34:42,902 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:34:42,902 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-13 08:34:45,094 | INFO | Loaded kermany train split: 4684 images; labels={'PNEUMONIA': 3418, 'NORMAL': 1266}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_train.csv
+2026-12-13 08:34:45,369 | INFO | Loaded kermany val split: 586 images; labels={'PNEUMONIA': 427, 'NORMAL': 159}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_val.csv
+2026-12-13 08:34:45,648 | INFO | Loaded kermany test split: 586 images; labels={'PNEUMONIA': 428, 'NORMAL': 158}; source=D:\DATN\csv_dataset\kermany\kermany_seed42_test.csv
+2026-12-13 08:34:45,740 | INFO | Data loaded: train=4684, validation=586, test=586
+2026-12-13 08:34:46,067 | INFO | Seed 42: loaded models\focallossalp\model_42.keras
+2026-12-13 08:34:46,068 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:34:51,248 | INFO | Seed 42 test metrics: {'accuracy': '0.9539', 'precision': '0.9320', 'recall': '0.9565', 'f1': '0.9432', 'auc': '0.9912'}
+2026-12-13 08:34:51,584 | INFO | Seed 52: loaded models\focallossalp\model_52.keras
+2026-12-13 08:34:51,584 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:34:56,638 | INFO | Seed 52 test metrics: {'accuracy': '0.9659', 'precision': '0.9551', 'recall': '0.9587', 'f1': '0.9568', 'auc': '0.9879'}
+2026-12-13 08:34:56,947 | INFO | Seed 62: loaded models\focallossalp\model_62.keras
+2026-12-13 08:34:56,948 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:35:02,000 | INFO | Seed 62 test metrics: {'accuracy': '0.9710', 'precision': '0.9640', 'recall': '0.9622', 'f1': '0.9631', 'auc': '0.9932'}
+2026-12-13 08:35:02,308 | INFO | Seed 72: loaded models\focallossalp\model_72.keras
+2026-12-13 08:35:02,309 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:35:07,458 | INFO | Seed 72 test metrics: {'accuracy': '0.9727', 'precision': '0.9709', 'recall': '0.9593', 'f1': '0.9649', 'auc': '0.9921'}
+2026-12-13 08:35:07,794 | INFO | Seed 82: loaded models\focallossalp\model_82.keras
+2026-12-13 08:35:07,795 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 08:35:12,957 | INFO | Seed 82 test metrics: {'accuracy': '0.9659', 'precision': '0.9521', 'recall': '0.9627', 'f1': '0.9572', 'auc': '0.9929'}
+2026-12-13 08:35:12,966 | INFO | Saved output\test_eval\kermany_focallossalp\test_runs_kermany_focallossalp.csv
+2026-12-13 08:35:12,969 | INFO | Saved output\test_eval\kermany_focallossalp\test_classification_report_by_seed_kermany_focallossalp.csv
+2026-12-13 08:35:13,007 | INFO | Saved output\test_eval\kermany_focallossalp\test_confusion_matrix_by_seed_kermany_focallossalp.csv
+2026-12-13 08:35:13,009 | INFO | overall_test | accuracy across 5 runs: 0.9659 +/- 0.0066
+2026-12-13 08:35:13,010 | INFO | overall_test | precision across 5 runs: 0.9548 +/- 0.0132
+2026-12-13 08:35:13,010 | INFO | overall_test | recall across 5 runs: 0.9599 +/- 0.0023
+2026-12-13 08:35:13,011 | INFO | overall_test | f1 across 5 runs: 0.9570 +/- 0.0076
+2026-12-13 08:35:13,011 | INFO | overall_test | auc across 5 runs: 0.9914 +/- 0.0019
+2026-12-13 08:35:13,012 | INFO | class_test | NORMAL precision across 5 runs: 0.9293 +/- 0.0299
+2026-12-13 08:35:13,013 | INFO | class_test | NORMAL recall across 5 runs: 0.9468 +/- 0.0110
+2026-12-13 08:35:13,013 | INFO | class_test | NORMAL f1-score across 5 runs: 0.9376 +/- 0.0105
+2026-12-13 08:35:13,014 | INFO | class_test | NORMAL roc_auc across 5 runs: 0.9914 +/- 0.0019
+2026-12-13 08:35:13,014 | INFO | class_test | PNEUMONIA precision across 5 runs: 0.9803 +/- 0.0038
+2026-12-13 08:35:13,015 | INFO | class_test | PNEUMONIA recall across 5 runs: 0.9729 +/- 0.0127
+2026-12-13 08:35:13,015 | INFO | class_test | PNEUMONIA f1-score across 5 runs: 0.9765 +/- 0.0047
+2026-12-13 08:35:13,016 | INFO | class_test | PNEUMONIA roc_auc across 5 runs: 0.9914 +/- 0.0019
+2026-12-13 08:35:13,019 | INFO | Saved output\test_eval\kermany_focallossalp\metrics_summary_kermany_focallossalp.csv
+2026-12-13 08:35:13,031 | INFO | Saved output\test_eval\kermany_focallossalp\test_classification_report_pooled_kermany_focallossalp.csv
+2026-12-13 08:35:13,043 | INFO | Saved output\test_eval\kermany_focallossalp\test_confusion_matrix_pooled_kermany_focallossalp.csv
+2026-12-13 08:35:13,164 | INFO | Saved output\test_eval\kermany_focallossalp\test_confusion_matrix_pooled_normalized_kermany_focallossalp.csv

@@ -1,0 +1,6 @@
+dataset,ablation,seed,accuracy,precision,recall,f1,auc
+kermany,focallossalp,42,0.9539,0.9320,0.9565,0.9432,0.9912
+kermany,focallossalp,52,0.9659,0.9551,0.9587,0.9568,0.9879
+kermany,focallossalp,62,0.9710,0.9640,0.9622,0.9631,0.9932
+kermany,focallossalp,72,0.9727,0.9709,0.9593,0.9649,0.9921
+kermany,focallossalp,82,0.9659,0.9521,0.9627,0.9572,0.9929

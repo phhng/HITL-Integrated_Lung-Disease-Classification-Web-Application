@@ -1,0 +1,8 @@
+dataset,ablation,scope,split,class,precision,recall,f1-score,support
+rahman,baseline,pooled,test,COVID,0.9511,0.9663,0.9586,1810.0000
+rahman,baseline,pooled,test,Lung_Opacity,0.9096,0.8887,0.8990,3010.0000
+rahman,baseline,pooled,test,Normal,0.9311,0.9447,0.9378,5095.0000
+rahman,baseline,pooled,test,Viral Pneumonia,0.9497,0.9015,0.9250,670.0000
+rahman,baseline,pooled,test,accuracy,0.9297,0.9297,0.9297,0.9297
+rahman,baseline,pooled,test,macro avg,0.9354,0.9253,0.9301,10585.0000
+rahman,baseline,pooled,test,weighted avg,0.9296,0.9297,0.9295,10585.0000

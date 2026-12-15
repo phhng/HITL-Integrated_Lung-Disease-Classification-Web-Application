@@ -1,0 +1,5 @@
+dataset,ablation,scope,split,unit,true_class,COVID,Lung_Opacity,Normal,Viral Pneumonia
+rahman,baseline,pooled,test,count,COVID,1705,38,29,38
+rahman,baseline,pooled,test,count,Lung_Opacity,120,2552,332,6
+rahman,baseline,pooled,test,count,Normal,117,151,4780,47
+rahman,baseline,pooled,test,count,Viral Pneumonia,25,1,41,603

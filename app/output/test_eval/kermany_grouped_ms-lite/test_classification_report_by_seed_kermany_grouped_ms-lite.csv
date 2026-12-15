@@ -1,0 +1,26 @@
+dataset,ablation,seed,split,class,precision,recall,f1-score,support
+kermany_grouped,ms-lite,42,test,NORMAL,0.9080,0.9427,0.9250,157.0000
+kermany_grouped,ms-lite,42,test,PNEUMONIA,0.9801,0.9672,0.9736,458.0000
+kermany_grouped,ms-lite,42,test,accuracy,0.9610,0.9610,0.9610,0.9610
+kermany_grouped,ms-lite,42,test,macro avg,0.9440,0.9550,0.9493,615.0000
+kermany_grouped,ms-lite,42,test,weighted avg,0.9617,0.9610,0.9612,615.0000
+kermany_grouped,ms-lite,52,test,NORMAL,0.9487,0.9427,0.9457,157.0000
+kermany_grouped,ms-lite,52,test,PNEUMONIA,0.9804,0.9825,0.9815,458.0000
+kermany_grouped,ms-lite,52,test,accuracy,0.9724,0.9724,0.9724,0.9724
+kermany_grouped,ms-lite,52,test,macro avg,0.9646,0.9626,0.9636,615.0000
+kermany_grouped,ms-lite,52,test,weighted avg,0.9723,0.9724,0.9723,615.0000
+kermany_grouped,ms-lite,62,test,NORMAL,0.9662,0.9108,0.9377,157.0000
+kermany_grouped,ms-lite,62,test,PNEUMONIA,0.9700,0.9891,0.9795,458.0000
+kermany_grouped,ms-lite,62,test,accuracy,0.9691,0.9691,0.9691,0.9691
+kermany_grouped,ms-lite,62,test,macro avg,0.9681,0.9500,0.9586,615.0000
+kermany_grouped,ms-lite,62,test,weighted avg,0.9691,0.9691,0.9688,615.0000
+kermany_grouped,ms-lite,72,test,NORMAL,0.9600,0.9172,0.9381,157.0000
+kermany_grouped,ms-lite,72,test,PNEUMONIA,0.9720,0.9869,0.9794,458.0000
+kermany_grouped,ms-lite,72,test,accuracy,0.9691,0.9691,0.9691,0.9691
+kermany_grouped,ms-lite,72,test,macro avg,0.9660,0.9520,0.9588,615.0000
+kermany_grouped,ms-lite,72,test,weighted avg,0.9690,0.9691,0.9689,615.0000
+kermany_grouped,ms-lite,82,test,NORMAL,0.9732,0.9236,0.9477,157.0000
+kermany_grouped,ms-lite,82,test,PNEUMONIA,0.9742,0.9913,0.9827,458.0000
+kermany_grouped,ms-lite,82,test,accuracy,0.9740,0.9740,0.9740,0.9740
+kermany_grouped,ms-lite,82,test,macro avg,0.9737,0.9574,0.9652,615.0000
+kermany_grouped,ms-lite,82,test,weighted avg,0.9740,0.9740,0.9738,615.0000

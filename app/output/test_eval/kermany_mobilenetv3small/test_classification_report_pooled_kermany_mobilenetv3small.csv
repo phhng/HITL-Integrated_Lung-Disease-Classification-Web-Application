@@ -1,0 +1,6 @@
+dataset,ablation,scope,split,class,precision,recall,f1-score,support
+kermany,mobilenetv3small,pooled,test,NORMAL,0.9499,0.9608,0.9553,790.0000
+kermany,mobilenetv3small,pooled,test,PNEUMONIA,0.9855,0.9813,0.9834,2140.0000
+kermany,mobilenetv3small,pooled,test,accuracy,0.9758,0.9758,0.9758,0.9758
+kermany,mobilenetv3small,pooled,test,macro avg,0.9677,0.9710,0.9693,2930.0000
+kermany,mobilenetv3small,pooled,test,weighted avg,0.9759,0.9758,0.9758,2930.0000

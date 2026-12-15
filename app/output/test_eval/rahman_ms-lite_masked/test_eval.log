@@ -1,0 +1,108 @@
+2026-12-06 19:06:03,173 | INFO | Dataset 'rahman' (tawsifurrahman/covid19-radiography-database) available at C:\Users\dehoa\.cache\kagglehub\datasets\tawsifurrahman\covid19-radiography-database\versions\5
+2026-12-06 19:06:12,912 | INFO | Loaded rahman train split: 16932 images; labels={'Normal': 8154, 'Lung_Opacity': 4809, 'COVID': 2893, 'Viral Pneumonia': 1076}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_train.csv
+2026-12-06 19:06:14,030 | INFO | Loaded rahman val split: 2116 images; labels={'Normal': 1019, 'Lung_Opacity': 601, 'COVID': 361, 'Viral Pneumonia': 135}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_val.csv
+2026-12-06 19:06:15,184 | INFO | Loaded rahman test split: 2117 images; labels={'Normal': 1019, 'Lung_Opacity': 602, 'COVID': 362, 'Viral Pneumonia': 134}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_test.csv
+2026-12-06 19:06:17,188 | INFO | Patch input: False (model_dir=models/rahman/masked/ms-lite)
+2026-12-06 19:06:17,189 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:06:17,189 | INFO | Data loaded: train=16932, validation=2116, test=2117
+2026-12-06 19:06:26,787 | INFO | Loaded rahman train split: 16932 images; labels={'Normal': 8154, 'Lung_Opacity': 4809, 'COVID': 2893, 'Viral Pneumonia': 1076}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_train.csv
+2026-12-06 19:06:27,888 | INFO | Loaded rahman val split: 2116 images; labels={'Normal': 1019, 'Lung_Opacity': 601, 'COVID': 361, 'Viral Pneumonia': 135}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_val.csv
+2026-12-06 19:06:28,935 | INFO | Loaded rahman test split: 2117 images; labels={'Normal': 1019, 'Lung_Opacity': 602, 'COVID': 362, 'Viral Pneumonia': 134}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_test.csv
+2026-12-06 19:06:30,924 | INFO | Data loaded: train=16932, validation=2116, test=2117
+2026-12-06 19:06:31,376 | INFO | Seed 42: loaded models\rahman\masked\ms-lite\model_42.keras
+2026-12-06 19:06:31,377 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:06:49,322 | INFO | Seed 42 test metrics: {'accuracy': '0.9419', 'precision': '0.9478', 'recall': '0.9432', 'f1': '0.9444', 'micro_auc': '0.9925'}
+2026-12-06 19:06:49,751 | INFO | Seed 52: loaded models\rahman\masked\ms-lite\model_52.keras
+2026-12-06 19:06:49,752 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:07:07,611 | INFO | Seed 52 test metrics: {'accuracy': '0.9419', 'precision': '0.9539', 'recall': '0.9334', 'f1': '0.9427', 'micro_auc': '0.9940'}
+2026-12-06 19:07:08,062 | INFO | Seed 62: loaded models\rahman\masked\ms-lite\model_62.keras
+2026-12-06 19:07:08,062 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:07:26,070 | INFO | Seed 62 test metrics: {'accuracy': '0.9372', 'precision': '0.9407', 'recall': '0.9376', 'f1': '0.9386', 'micro_auc': '0.9936'}
+2026-12-06 19:07:26,659 | INFO | Seed 72: loaded models\rahman\masked\ms-lite\model_72.keras
+2026-12-06 19:07:26,660 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:07:44,693 | INFO | Seed 72 test metrics: {'accuracy': '0.9282', 'precision': '0.9429', 'recall': '0.9144', 'f1': '0.9279', 'micro_auc': '0.9912'}
+2026-12-06 19:07:45,380 | INFO | Seed 82: loaded models\rahman\masked\ms-lite\model_82.keras
+2026-12-06 19:07:45,381 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-06 19:08:03,562 | INFO | Seed 82 test metrics: {'accuracy': '0.9273', 'precision': '0.9419', 'recall': '0.9078', 'f1': '0.9230', 'micro_auc': '0.9923'}
+2026-12-06 19:08:03,571 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_runs_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,573 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_classification_report_by_seed_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,576 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_by_seed_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,578 | INFO | overall_test | accuracy across 5 runs: 0.9353 +/- 0.0064
+2026-12-06 19:08:03,579 | INFO | overall_test | precision across 5 runs: 0.9454 +/- 0.0049
+2026-12-06 19:08:03,579 | INFO | overall_test | recall across 5 runs: 0.9273 +/- 0.0137
+2026-12-06 19:08:03,580 | INFO | overall_test | f1 across 5 runs: 0.9353 +/- 0.0084
+2026-12-06 19:08:03,580 | INFO | overall_test | micro_auc across 5 runs: 0.9927 +/- 0.0010
+2026-12-06 19:08:03,581 | INFO | class_test | COVID precision across 5 runs: 0.9574 +/- 0.0141
+2026-12-06 19:08:03,581 | INFO | class_test | COVID recall across 5 runs: 0.9713 +/- 0.0251
+2026-12-06 19:08:03,582 | INFO | class_test | COVID f1-score across 5 runs: 0.9640 +/- 0.0110
+2026-12-06 19:08:03,582 | INFO | class_test | COVID roc_auc across 5 runs: 0.9987 +/- 0.0009
+2026-12-06 19:08:03,583 | INFO | class_test | Lung_Opacity precision across 5 runs: 0.9447 +/- 0.0197
+2026-12-06 19:08:03,583 | INFO | class_test | Lung_Opacity recall across 5 runs: 0.8751 +/- 0.0089
+2026-12-06 19:08:03,584 | INFO | class_test | Lung_Opacity f1-score across 5 runs: 0.9083 +/- 0.0061
+2026-12-06 19:08:03,584 | INFO | class_test | Lung_Opacity roc_auc across 5 runs: 0.9824 +/- 0.0024
+2026-12-06 19:08:03,584 | INFO | class_test | Normal precision across 5 runs: 0.9205 +/- 0.0059
+2026-12-06 19:08:03,585 | INFO | class_test | Normal recall across 5 runs: 0.9627 +/- 0.0087
+2026-12-06 19:08:03,585 | INFO | class_test | Normal f1-score across 5 runs: 0.9411 +/- 0.0053
+2026-12-06 19:08:03,586 | INFO | class_test | Normal roc_auc across 5 runs: 0.9835 +/- 0.0014
+2026-12-06 19:08:03,586 | INFO | class_test | Viral Pneumonia precision across 5 runs: 0.9592 +/- 0.0106
+2026-12-06 19:08:03,587 | INFO | class_test | Viral Pneumonia recall across 5 runs: 0.9000 +/- 0.0424
+2026-12-06 19:08:03,588 | INFO | class_test | Viral Pneumonia f1-score across 5 runs: 0.9279 +/- 0.0185
+2026-12-06 19:08:03,589 | INFO | class_test | Viral Pneumonia roc_auc across 5 runs: 0.9989 +/- 0.0003
+2026-12-06 19:08:03,647 | INFO | Saved output\test_eval\rahman_ms-lite_masked\metrics_summary_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,664 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_classification_report_pooled_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,685 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_pooled_rahman_ms-lite_masked.csv
+2026-12-06 19:08:03,819 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_pooled_normalized_rahman_ms-lite_masked.csv
+2026-12-13 01:05:12,481 | INFO | Dataset 'rahman' (tawsifurrahman/covid19-radiography-database) available at C:\Users\dehoa\.cache\kagglehub\datasets\tawsifurrahman\covid19-radiography-database\versions\5
+2026-12-13 01:05:22,378 | INFO | Loaded rahman train split: 16932 images; labels={'Normal': 8154, 'Lung_Opacity': 4809, 'COVID': 2893, 'Viral Pneumonia': 1076}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_train.csv
+2026-12-13 01:05:23,560 | INFO | Loaded rahman val split: 2116 images; labels={'Normal': 1019, 'Lung_Opacity': 601, 'COVID': 361, 'Viral Pneumonia': 135}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_val.csv
+2026-12-13 01:05:24,637 | INFO | Loaded rahman test split: 2117 images; labels={'Normal': 1019, 'Lung_Opacity': 602, 'COVID': 362, 'Viral Pneumonia': 134}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_test.csv
+2026-12-13 01:05:27,876 | INFO | Patch input: False (model_dir=models/rahman/masked/ms-lite)
+2026-12-13 01:05:27,877 | INFO | test_ds element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:05:27,917 | INFO | Data loaded: train=16932, validation=2116, test=2117
+2026-12-13 01:05:37,636 | INFO | Loaded rahman train split: 16932 images; labels={'Normal': 8154, 'Lung_Opacity': 4809, 'COVID': 2893, 'Viral Pneumonia': 1076}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_train.csv
+2026-12-13 01:05:38,747 | INFO | Loaded rahman val split: 2116 images; labels={'Normal': 1019, 'Lung_Opacity': 601, 'COVID': 361, 'Viral Pneumonia': 135}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_val.csv
+2026-12-13 01:05:39,790 | INFO | Loaded rahman test split: 2117 images; labels={'Normal': 1019, 'Lung_Opacity': 602, 'COVID': 362, 'Viral Pneumonia': 134}; source=D:\DATN\csv_dataset\rahman\rahman_seed42_test.csv
+2026-12-13 01:05:41,768 | INFO | Data loaded: train=16932, validation=2116, test=2117
+2026-12-13 01:05:42,119 | INFO | Seed 42: loaded models\rahman\masked\ms-lite\model_42.keras
+2026-12-13 01:05:42,120 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:06:00,066 | INFO | Seed 42 test metrics: {'accuracy': '0.9419', 'precision': '0.9478', 'recall': '0.9432', 'f1': '0.9444', 'micro_auc': '0.9925'}
+2026-12-13 01:06:00,389 | INFO | Seed 52: loaded models\rahman\masked\ms-lite\model_52.keras
+2026-12-13 01:06:00,389 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:06:18,124 | INFO | Seed 52 test metrics: {'accuracy': '0.9419', 'precision': '0.9539', 'recall': '0.9334', 'f1': '0.9427', 'micro_auc': '0.9940'}
+2026-12-13 01:06:18,436 | INFO | Seed 62: loaded models\rahman\masked\ms-lite\model_62.keras
+2026-12-13 01:06:18,437 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:06:36,065 | INFO | Seed 62 test metrics: {'accuracy': '0.9372', 'precision': '0.9407', 'recall': '0.9376', 'f1': '0.9386', 'micro_auc': '0.9936'}
+2026-12-13 01:06:36,380 | INFO | Seed 72: loaded models\rahman\masked\ms-lite\model_72.keras
+2026-12-13 01:06:36,381 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:06:53,799 | INFO | Seed 72 test metrics: {'accuracy': '0.9282', 'precision': '0.9429', 'recall': '0.9144', 'f1': '0.9279', 'micro_auc': '0.9912'}
+2026-12-13 01:06:54,113 | INFO | Seed 82: loaded models\rahman\masked\ms-lite\model_82.keras
+2026-12-13 01:06:54,114 | INFO | Model inputs: 1; dataset element: (TensorSpec(shape=(None, 224, 224, 3), dtype=tf.float32, name=None), TensorSpec(shape=(None,), dtype=tf.int32, name=None))
+2026-12-13 01:07:11,808 | INFO | Seed 82 test metrics: {'accuracy': '0.9273', 'precision': '0.9419', 'recall': '0.9078', 'f1': '0.9230', 'micro_auc': '0.9923'}
+2026-12-13 01:07:11,817 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_runs_rahman_ms-lite_masked.csv
+2026-12-13 01:07:11,819 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_classification_report_by_seed_rahman_ms-lite_masked.csv
+2026-12-13 01:07:11,821 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_by_seed_rahman_ms-lite_masked.csv
+2026-12-13 01:07:11,822 | INFO | overall_test | accuracy across 5 runs: 0.9353 +/- 0.0064
+2026-12-13 01:07:11,823 | INFO | overall_test | precision across 5 runs: 0.9454 +/- 0.0049
+2026-12-13 01:07:11,824 | INFO | overall_test | recall across 5 runs: 0.9273 +/- 0.0137
+2026-12-13 01:07:11,825 | INFO | overall_test | f1 across 5 runs: 0.9353 +/- 0.0084
+2026-12-13 01:07:11,826 | INFO | overall_test | micro_auc across 5 runs: 0.9927 +/- 0.0010
+2026-12-13 01:07:11,826 | INFO | class_test | COVID precision across 5 runs: 0.9574 +/- 0.0141
+2026-12-13 01:07:11,827 | INFO | class_test | COVID recall across 5 runs: 0.9713 +/- 0.0251
+2026-12-13 01:07:11,828 | INFO | class_test | COVID f1-score across 5 runs: 0.9640 +/- 0.0110
+2026-12-13 01:07:11,828 | INFO | class_test | COVID roc_auc across 5 runs: 0.9987 +/- 0.0009
+2026-12-13 01:07:11,829 | INFO | class_test | Lung_Opacity precision across 5 runs: 0.9447 +/- 0.0197
+2026-12-13 01:07:11,829 | INFO | class_test | Lung_Opacity recall across 5 runs: 0.8751 +/- 0.0089
+2026-12-13 01:07:11,830 | INFO | class_test | Lung_Opacity f1-score across 5 runs: 0.9083 +/- 0.0061
+2026-12-13 01:07:11,830 | INFO | class_test | Lung_Opacity roc_auc across 5 runs: 0.9824 +/- 0.0024
+2026-12-13 01:07:11,831 | INFO | class_test | Normal precision across 5 runs: 0.9205 +/- 0.0059
+2026-12-13 01:07:11,832 | INFO | class_test | Normal recall across 5 runs: 0.9627 +/- 0.0087
+2026-12-13 01:07:11,832 | INFO | class_test | Normal f1-score across 5 runs: 0.9411 +/- 0.0053
+2026-12-13 01:07:11,833 | INFO | class_test | Normal roc_auc across 5 runs: 0.9835 +/- 0.0014
+2026-12-13 01:07:11,833 | INFO | class_test | Viral Pneumonia precision across 5 runs: 0.9592 +/- 0.0106
+2026-12-13 01:07:11,834 | INFO | class_test | Viral Pneumonia recall across 5 runs: 0.9000 +/- 0.0424
+2026-12-13 01:07:11,835 | INFO | class_test | Viral Pneumonia f1-score across 5 runs: 0.9279 +/- 0.0185
+2026-12-13 01:07:11,835 | INFO | class_test | Viral Pneumonia roc_auc across 5 runs: 0.9989 +/- 0.0003
+2026-12-13 01:07:11,838 | INFO | Saved output\test_eval\rahman_ms-lite_masked\metrics_summary_rahman_ms-lite_masked.csv
+2026-12-13 01:07:11,855 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_classification_report_pooled_rahman_ms-lite_masked.csv
+2026-12-13 01:07:11,875 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_pooled_rahman_ms-lite_masked.csv
+2026-12-13 01:07:12,008 | INFO | Saved output\test_eval\rahman_ms-lite_masked\test_confusion_matrix_pooled_normalized_rahman_ms-lite_masked.csv

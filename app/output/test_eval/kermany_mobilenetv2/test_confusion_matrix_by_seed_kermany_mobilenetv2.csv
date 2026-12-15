@@ -1,0 +1,11 @@
+dataset,ablation,seed,split,unit,true_class,NORMAL,PNEUMONIA
+kermany,mobilenetv2,42,test,count,NORMAL,154,4
+kermany,mobilenetv2,42,test,count,PNEUMONIA,8,420
+kermany,mobilenetv2,52,test,count,NORMAL,153,5
+kermany,mobilenetv2,52,test,count,PNEUMONIA,8,420
+kermany,mobilenetv2,62,test,count,NORMAL,152,6
+kermany,mobilenetv2,62,test,count,PNEUMONIA,9,419
+kermany,mobilenetv2,72,test,count,NORMAL,154,4
+kermany,mobilenetv2,72,test,count,PNEUMONIA,12,416
+kermany,mobilenetv2,82,test,count,NORMAL,151,7
+kermany,mobilenetv2,82,test,count,PNEUMONIA,8,420
