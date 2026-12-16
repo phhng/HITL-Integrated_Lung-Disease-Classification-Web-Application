@@ -32,7 +32,8 @@ PENDING_FEEDBACK = None
 
 MODEL_CONFIGS = {
     "Kermany": {
-        "filename": "kermanymodel_42.keras",
+        "directory": os.path.join("img_split", "ms-lite"),
+        "filename": "model_42.keras",
         "num_classes": 2,
         "classes": {
             # "normal": "Bình thường",
@@ -43,7 +44,8 @@ MODEL_CONFIGS = {
     },
 
     "Rahman": {
-        "filename": "cov_model_42.keras",
+        "directory": os.path.join("rahman", "unmasked", "ms-lite"),
+        "filename": "model_42.keras",
         "num_classes": 4,
         "classes": {
             "covid-19": "COVID-19",
@@ -57,7 +59,8 @@ MODEL_CONFIGS = {
     },
     # "Rahman với lớp cắt": {
     "Rahman with segmentation masks": {
-        "filename": "cov_masked_42.keras",
+        "directory": os.path.join("rahman", "masked", "ms-lite"),
+        "filename": "model_42.keras",
         "num_classes": 4,
         "classes": {
             "covid-19": "COVID-19",
@@ -71,11 +74,16 @@ MODEL_CONFIGS = {
     },
 }
 
-# Load all models ahead of time (only once)
 AVAILABLE_MODELS = {}
     
 for key, cfg in MODEL_CONFIGS.items():
-    path = os.path.join(current_dir, ".." , "models", cfg["filename"])
+    path = os.path.join(
+        current_dir,
+        "..",
+        "models",
+        cfg["directory"],
+        cfg["filename"]
+    )
     model = load_model(path, cfg["num_classes"])
     
     AVAILABLE_MODELS[key] = {
@@ -85,7 +93,6 @@ for key, cfg in MODEL_CONFIGS.items():
         "classes": cfg["classes"]
     }
 
-# Default active model
 ACTIVE_MODEL_KEY = "Kermany"
 
 def make_confidence_bar(conf):
